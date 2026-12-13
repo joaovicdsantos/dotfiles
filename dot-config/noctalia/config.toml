@@ -1,0 +1,5 @@
+[shell]
+polkit_agent = true
+
+[bar.default]
+margin_ends = 0
