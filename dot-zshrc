@@ -6,8 +6,6 @@ plugins=(git zsh-syntax-highlighting zsh-autosuggestions dotenv)
 
 [ -r "$ZSH/oh-my-zsh.sh" ] && source "$ZSH/oh-my-zsh.sh"
 
-[ -r "$HOME/.sdkman/bin/sdkman-init.sh" ] && source "$HOME/.sdkman/bin/sdkman-init.sh"
-
 # Preferred editor for local and remote sessions
 export EDITOR='nvim'
 export VISUAL='nvim'
@@ -37,12 +35,4 @@ alias gfgp="git fetch && git pull"
 # - shred alias
 alias rmm="shred -z -n 2 -u"
 
-alias ssdtaesquisito="sudo fstrim -av"
-
-alias protontricks='flatpak run com.github.Matoking.protontricks'
-
 command -v starship >/dev/null && eval "$(starship init zsh)"
-#
-### bling.sh source start
-test -f /usr/share/ublue-os/bling/bling.sh && source /usr/share/ublue-os/bling/bling.sh
-### bling.sh source end
