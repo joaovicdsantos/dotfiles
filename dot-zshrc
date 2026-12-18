@@ -10,6 +10,11 @@ plugins=(git zsh-syntax-highlighting zsh-autosuggestions dotenv)
 export EDITOR='nvim'
 export VISUAL='nvim'
 
+
+# PATH
+export PATH="$HOME/.local/bin:$PATH"
+
+
 # Aliases
 # - ls alias - eza
 alias ls='eza --icons'
@@ -35,4 +40,16 @@ alias gfgp="git fetch && git pull"
 # - shred alias
 alias rmm="shred -z -n 2 -u"
 
+
+# Backblaze backup
+backup-sync() {
+  mountpoint -q /mnt/backup || { echo "❌ /mnt/backup is not mounted"; return 1; }
+  rclone sync /mnt/backup/ backblaze:backup-budinha --checksum --progress \
+    --transfers 32 --checkers 8 \
+    --exclude "lost+found/**" --exclude ".Trash-*/**" --exclude "tmp/**" "$@"
+}
+
+
+# Run starship
 command -v starship >/dev/null && eval "$(starship init zsh)"
+

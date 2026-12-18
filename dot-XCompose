@@ -1,0 +1,6 @@
+include "%L"
+
+<dead_acute> <c> : "ç" ccedila
+<dead_acute> <C> : "Ç" Ccedila
+<acute> <c> : "ç" ccedila
+<acute> <C> : "Ç" ccedila
