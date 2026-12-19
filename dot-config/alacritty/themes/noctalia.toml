@@ -1,68 +1,68 @@
 [colors.primary]
-background = '#101415'
-foreground = '#dfe3e5'
+background = '#000000'
+foreground = '#e1e2e6'
 
 [colors.cursor]
-text = '#101415'
-cursor = '#dfe3e5'
+text = '#000000'
+cursor = '#e1e2e6'
 
 [colors.vi_mode_cursor]
-text = '#101415'
-cursor = '#78d3ec'
+text = '#000000'
+cursor = '#8dcef9'
 
 [colors.search.matches]
-foreground = '#3e484c'
-background = '#e4b5fb'
+foreground = '#323a40'
+background = '#e7b5f5'
 
 [colors.search.focused_match]
-foreground = '#3e484c'
-background = '#78d3ec'
+foreground = '#323a40'
+background = '#8dcef9'
 
 [colors.footer_bar]
-foreground = '#3e484c'
-background = '#dfe3e5'
+foreground = '#323a40'
+background = '#e1e2e6'
 
 [colors.hints.start]
-foreground = '#3e484c'
-background = '#abccd6'
+foreground = '#323a40'
+background = '#b1cadc'
 
 [colors.hints.end]
-foreground = '#3e484c'
-background = '#abccd6'
+foreground = '#323a40'
+background = '#b1cadc'
 
 [colors.selection]
-text = '#bec8cc'
-background = '#3e484c'
+text = '#c0c7cf'
+background = '#40484e'
 
 
 [colors.normal]
-black   = '#3e484c'
+black   = '#40484e'
 red     = '#ffb4ab'
-green   = '#78d3ec'
-yellow  = '#abccd6'
-blue    = '#e4b5fb'
-magenta = '#8dcdfe'
-cyan    = '#bbc6e3'
-white   = '#bec8cc'
+green   = '#8dcef9'
+yellow  = '#b1cadc'
+blue    = '#e7b5f5'
+magenta = '#a9c7ff'
+cyan    = '#c5c4e2'
+white   = '#c0c7cf'
 
 
 [colors.bright]
-black   = '#889296'
+black   = '#8a9299'
 red     = '#ffcbc5'
-green   = '#85e4ff'
-yellow  = '#b7dbfa'
-blue    = '#efcaff'
-magenta = '#d8d2ff'
-cyan    = '#abe1de'
-white   = '#dfe3e5'
+green   = '#adddff'
+yellow  = '#addfeb'
+blue    = '#f4c8ff'
+magenta = '#c4d7ff'
+cyan    = '#b5e2c7'
+white   = '#e1e2e6'
 
 
 [colors.dim]
-black   = '#3e484c'
+black   = '#40484e'
 red     = '#ffb4ab'
-green   = '#78d3ec'
-yellow  = '#abccd6'
-blue    = '#e4b5fb'
-magenta = '#8dcdfe'
-cyan    = '#bbc6e3'
-white   = '#bec8cc'
+green   = '#8dcef9'
+yellow  = '#b1cadc'
+blue    = '#e7b5f5'
+magenta = '#a9c7ff'
+cyan    = '#c5c4e2'
+white   = '#c0c7cf'

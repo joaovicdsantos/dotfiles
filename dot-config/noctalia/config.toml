@@ -168,6 +168,7 @@ telemetry_enabled = true
 builtin = "Tokyo-Night"
 community_palette = "Oxocarbon"
 custom_palette = "wallpaper-fs"
+pure_black_dark = true
 source = "wallpaper"
 
     [theme.templates]
@@ -177,13 +178,13 @@ source = "wallpaper"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/buda/Pictures/wallhaven-85mk1k.jpg"
+    path = "/home/buda/Pictures/wallhaven-rr8xwq.png"
 
     [wallpaper.last]
-    path = "/home/buda/Pictures/wallhaven-85mk1k.jpg"
+    path = "/home/buda/Pictures/wallhaven-rr8xwq.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/buda/Pictures/wallhaven-85mk1k.jpg"
+    path = "/home/buda/Pictures/wallhaven-rr8xwq.png"
 
     [wallpaper.monitors.Virtual-1]
     path = "/home/buda/Pictures/wallpaper.png"
