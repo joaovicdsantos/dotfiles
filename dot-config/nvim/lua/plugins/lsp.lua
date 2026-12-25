@@ -83,7 +83,7 @@ return {
 			}
 
 			require("mason-lspconfig").setup({
-				ensure_installed = { "lua_ls", "ts_ls", "rust_analyzer" },
+				ensure_installed = { "lua_ls" },
 				handlers = {
 					function(server)
 						if overrides[server] then
