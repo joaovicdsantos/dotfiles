@@ -5,6 +5,12 @@ return {
 		opts = {
 			picker = {
 				sources = {
+					files = {
+						follow = true,
+					},
+					grep = {
+						follow = true,
+					},
 					explorer = {
 						win = {
 							input = {
