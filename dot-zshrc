@@ -16,14 +16,13 @@ export PATH="$HOME/.local/bin:$PATH"
 
 
 # Aliases
-# - ls alias - eza
-alias ls='eza --icons'
-alias l='eza -lh'
-alias ll='eza -lah'
-alias la='eza -A'
-alias lm='eza -m'
-alias lr='eza -R'
-alias lg='eza -l --group-directories-first'
+# - ls aliases
+alias l='ls -lh'
+alias ll='ls -lah'
+alias la='ls -A'
+alias lm='ls -m'
+alias lr='ls -R'
+alias lg='ls -l --group-directories-first'
 
 # - git alias
 alias gd='git diff'
@@ -39,15 +38,6 @@ alias gfgp="git fetch && git pull"
 
 # - shred alias
 alias rmm="shred -z -n 2 -u"
-
-
-# Backblaze backup
-backup-sync() {
-  mountpoint -q /mnt/backup || { echo "❌ /mnt/backup is not mounted"; return 1; }
-  rclone sync /mnt/backup/ backblaze:backup-budinha --checksum --progress \
-    --transfers 32 --checkers 8 \
-    --exclude "lost+found/**" --exclude ".Trash-*/**" --exclude "tmp/**" "$@"
-}
 
 
 # Run starship
