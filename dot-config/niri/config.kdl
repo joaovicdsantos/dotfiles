@@ -89,7 +89,7 @@ output "HDMI-A-1" {
   mode "2560x1080@74.991"
 
   // You can use integer or fractional scale, for example use 1.5 for 150% scale.
-  scale 1
+  scale 1.05
 
   // Transform allows to rotate the output counter-clockwise, valid values are:
   // normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270.
@@ -122,7 +122,9 @@ layout {
   // - "always", the focused column will always be centered.
   // - "on-overflow", focusing a column will center it if it doesn't fit
   //   together with the previously focused column.
-  center-focused-column "on-overflow"
+  center-focused-column "never"
+
+  always-center-single-column
 
   // You can customize the widths that "switch-preset-column-width" (Mod+R) toggles between.
   preset-column-widths {
@@ -369,12 +371,15 @@ window-rule {
 window-rule {
   match app-id="mpv"
   open-floating true
+
+  default-column-width { fixed 1080; }
+  default-window-height { fixed 920; }
 }
 
 /*
-  Noctalia
-  Disable xray on all our surfaces so it looks more realistic.
-  Noctalia publishes blur regions automatically when ext-background-effects is available.
+Noctalia
+Disable xray on all our surfaces so it looks more realistic.
+Noctalia publishes blur regions automatically when ext-background-effects is available.
 */
 layer-rule {
   match namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
@@ -386,11 +391,11 @@ layer-rule {
 
 /* Enable blur on noctalia's window switcher and disable xray. */
 layer-rule {
-    match namespace="noctalia-window-switcher"
-    background-effect {
-        blur true
-        xray false
-    }
+  match namespace="noctalia-window-switcher"
+  background-effect {
+    blur true
+    xray false
+  }
 }
 
 binds {
