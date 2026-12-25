@@ -47,11 +47,11 @@ widget_order = [ "lockscreen-login-box@Virtual-1", "lockscreen-login-box@HDMI-A-
     [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1280.0
-    cy = 898.0
+    cx = 1219.0
+    cy = 855.594482421875
     output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 2560.0
+    placement_height = 1029.0
+    placement_width = 2438.0
     rotation = 0.0
     type = "login_box"
 
@@ -106,7 +106,7 @@ widget_order = [ "lockscreen-login-box@Virtual-1", "lockscreen-login-box@HDMI-A-
 keyboard_layout = false
 
 [plugins]
-enabled = [ "noctalia/wallhaven", "vn1k/icons" ]
+enabled = [ "noctalia/wallhaven", "vn1k/icons", "thaer99ob/default-apps" ]
 
 [shell]
 font_family = "Inter Variable"
@@ -164,12 +164,16 @@ telemetry_enabled = true
         shortcut = "5"
         variant = "destructive"
 
+    [shell.window_switcher]
+    mru = true
+
 [theme]
 builtin = "Tokyo-Night"
 community_palette = "Oxocarbon"
 custom_palette = "wallpaper-fs"
 pure_black_dark = true
 source = "wallpaper"
+wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "gtk3", "gtk4", "niri" ]
