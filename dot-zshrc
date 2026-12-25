@@ -46,9 +46,12 @@ backup-sync() {
   mountpoint -q /mnt/backup || { echo "❌ /mnt/backup is not mounted"; return 1; }
   rclone sync /mnt/backup/ backblaze:backup-budinha --checksum --progress \
     --transfers 32 --checkers 8 \
-    --exclude "lost+found/**" --exclude ".Trash-*/**" --exclude "tmp/**" "$@"
+    --exclude "lost+found/**" --exclude ".Trash-*/**" --exclude "tmp/**" --exclude "__pycache__/**" "$@"
 }
 
+backup-cleanup() {
+  rclone cleanup backblaze:backup-budinha --progress "$@"
+}
 
 # Run starship
 command -v starship >/dev/null && eval "$(starship init zsh)"
