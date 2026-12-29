@@ -6,6 +6,8 @@ plugins=(git zsh-syntax-highlighting zsh-autosuggestions dotenv)
 
 [ -r "$ZSH/oh-my-zsh.sh" ] && source "$ZSH/oh-my-zsh.sh"
 
+ZSH_DOTENV_PROMPT=false
+
 # Preferred editor for local and remote sessions
 export EDITOR='nvim'
 export VISUAL='nvim'
